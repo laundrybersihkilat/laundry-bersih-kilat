@@ -1,0 +1,5 @@
+# Konfigurasi Environment Aplikasi Laundry Bersih Kilat
+APP_NAME="Laundry Bersih Kilat"
+APP_EMAIL="laundrybersihkilat@gmail.com"
+TELEGRAM_BOT_TOKEN="ISI_TOKEN_BOT_TELEGRAM_ANDA_DI_SINI"
+TELEGRAM_CHAT_ID="ISI_CHAT_ID_OWNER_DI_SINI"
